@@ -10,3 +10,5 @@ hawx.me/code/route v1.0.0 h1:oSH04y0xTXUY5dflvRyUYl+yqs5J/lDvbOwMJc80sYY=
 hawx.me/code/route v1.0.0/go.mod h1:SKWPgx9IKsK2Yy66xj1bSRBOTMwR6kFQcLMjgajaeAc=
 hawx.me/code/serve v0.0.0-20190207181551-eb94630184cf h1:8rHeLEfK+pyTPkL/kH5THN2HgtfbuMeHnnneMFijo3Y=
 hawx.me/code/serve v0.0.0-20190207181551-eb94630184cf/go.mod h1:3Nhu3uATqipwDDYpeaS/SEIBvC2vbO0hdqYmHffpwRU=
+hawx.me/code/serve v0.1.0 h1:Eh3Y6rg1m1arLL8jyyV8TZ2MJb3flGbHkVDLcXgo1Y8=
+hawx.me/code/serve v0.1.0/go.mod h1:3Nhu3uATqipwDDYpeaS/SEIBvC2vbO0hdqYmHffpwRU=
